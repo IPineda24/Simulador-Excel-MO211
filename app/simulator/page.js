@@ -155,7 +155,7 @@ function SimulatorContent() {
   const [projectIdx, setProjectIdx] = useState(0)
   const [questionIdx, setQuestionIdx] = useState(0)
   const [questionStates, setQuestionStates] = useState({})
-  const [secondsLeft, setSecondsLeft] = useState(50 * 60)
+  const [secondsLeft, setSecondsLeft] = useState(140 * 60)
   const [showSummary, setShowSummary] = useState(false)
 
   // Exam 3 intake popup

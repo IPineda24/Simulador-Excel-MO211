@@ -253,11 +253,11 @@ export default function HomePage() {
             <div className="w-12 h-12 rounded-xl bg-[#0e7490]/10 border border-[#0e7490]/20 flex items-center justify-center">
               <span className="text-2xl">🔐</span>
             </div>
-            <span className="text-[#0e7490]/60 text-xs font-mono uppercase tracking-widest pt-1">5 Projects</span>
+            <span className="text-[#0e7490]/60 text-xs font-mono uppercase tracking-widest pt-1">9 Projects</span>
           </div>
           <h2 className="font-display text-2xl font-bold text-sim-text mb-2"
             style={ { fontFamily: 'Syne, sans-serif' } }>
-            Exam 4
+            Final test
           </h2>
           <p className="text-sim-muted text-sm leading-relaxed mb-6">
             Examen con acceso restringido. Solo disponible para quienes cuenten con la contraseña.

@@ -971,6 +971,49 @@
   ],
   "exam_project4": [
     {
+      "id": "ep2_trey",
+      "name": "Trey Research",
+      "file": "./exam project3/TreyResearch.xlsx",
+      "questions": [
+        {
+          "id": "ep2_q19",
+          "variants": [
+            "Protect the workbook structure using the password \"666\" so users cannot add, delete, move, rename, or hide worksheets while analyzing reef research data from the Hawaiian Islands."
+          ]
+        },
+        {
+          "id": "ep2_q20",
+          "variants": [
+            "On the \"Juvenile Fish\" worksheet, restrict the \"Number\" column so that only negative decimal can be entered "
+          ]
+        },
+        {
+          "id": "ep2_q21",
+          "variants": [
+            "Modify the conditional formatting rule applied to the \"Adult\" column on the \"Fish Survey\" worksheet by applying an Icon Sets 3 flags style and reversing the icon order."
+          ]
+        },
+        {
+          "id": "ep2_q22",
+          "variants": [
+            "On the \"Fish Survey\" worksheet, in cell D104, calculate the average number of Juvenile fish for records where the Reef Type is \"Natural\" and \"Island\" is \"Molokai\". Use a formula that will continue to work as new data is added to the table."
+          ]
+        },
+        {
+          "id": "ep2_q23",
+          "variants": [
+            "Modify the PivotTable on the \"Predators Nearby\" worksheet by adding \"Reef Type\" to the Filters area and configuring it to show only \"Artificial\" data."
+          ]
+        },
+        {
+          "id": "ep2_q24",
+          "variants": [
+            "On the \"Hawaiian Islands\" worksheet, create a Bar of Pie PivotChart that shows the PivotTable data. The exact size and position of the chart do not matter."
+          ]
+        }
+      ]
+    },
+    {
       "id": "ep1_Bellows College",
       "name": "Bellows College",
       "file": "./exam project4/Bellows College.xlsm",
@@ -997,6 +1040,74 @@
           "id": "ep1_q4",
           "variants": [
             "On the 'Summary' worksheet, in cell A4, create a PivoTable using the data in the 'Exam Results' table of the 'Results' worksheet"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep2_firstup",
+      "name": "First Up Consultants",
+      "file": "./exam project3/First_Up_Consultants.xlsx",
+      "questions": [
+        {
+          "id": "ep2_q6",
+          "variants": [
+            "You are preparing a report for First Up Consultants. On the \"Billing\" worksheet, for the \"Date\" column, create a custom number format to display the month follow the day in number follow the year in number and finally the day in a text format. For example, 'January 20 1975, Monday' "
+          ]
+        },
+        {
+          "id": "ep2_q7",
+          "variants": [
+            "On the \"Consultants\" worksheet, enter a formula in cell J4 that displays a list of Hourly Pay based on the \"Title\" displayed in cell J3 and if is empty add the text 'Not found' Use a formula that will reflect \"Title\" changes to J3."
+          ]
+        },
+        {
+          "id": "ep2_q8",
+          "variants": [
+            "On the \"Billing\" worksheet, create a Histogram Pareto chart that shows the \"Project Cost\" in bins Overflow bin of \"8000\". The chart size and position do not matter."
+          ]
+        },
+        {
+          "id": "ep2_q9",
+          "variants": [
+            "On the \"Billing Analysis\" worksheet, in the PivotTable, create a calculated field named \"Total Amount\" that divide the \"Project Cost\" by \"Amount Payable\". Display the calculated field for each client."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep2_analytical",
+      "name": "Analytical Computing",
+      "file": "./exam project3/Analytical Computing.xlsx",
+      "questions": [
+        {
+          "id": "ep2_q1",
+          "variants": [
+            "You are modifying a class gradebook. On the \"Assignments\" worksheet, in the \"Total\" column, create a conditional formatting rule. Use a formula to format the text in Orange, accent 2, Lighter 40% font color and Bold Italic and double underline font style if the \"Total\" score is less than or equal the \"Passing Score\" in cell B29."
+          ]
+        },
+        {
+          "id": "ep2_q2",
+          "variants": [
+            "On the \"Grades\" worksheet, in the \"Exams\" column, enter a formula that displays a \"Letter Grade\" for each student. Use the \"Grade Conversion\" table to determine the letter grade based on the \"Total\" column in the \"Grades\" table."
+          ]
+        },
+        {
+          "id": "ep2_q3",
+          "variants": [
+            "On the \"Grades\" worksheet, create a scenario named \"New Total\" that changes the value in cell E4 to \"90\". Allow changes to be made to the scenario. Then close the Scenario Manager."
+          ]
+        },
+        {
+          "id": "ep2_q4",
+          "variants": [
+            "On the \"Exams\" worksheet, create a chart that displays the \"Maximum\" and \"Minimum\" for each student as a Line with Markers on a secondary axis and the \"Total\" scores as a Staked area. Display student \"ID\" numbers as the horizontal axis labels."
+          ]
+        },
+        {
+          "id": "ep2_q5",
+          "variants": [
+            "On the \"Enrollment Analysis\" worksheet, rename the value field as \"Percentage\". Show number format as a percentage and show value as % of Grand total "
           ]
         }
       ]
@@ -1046,7 +1157,7 @@
         {
           "id": "ep3_q1",
           "variants": [
-            "You are tracking inventory and work orders for Adventure Works Cycles. Configure Excel to save an AutoRecover version of each open file every '2' minutes"
+            "You are tracking inventory and work orders for Adventure Works Cycles. Configure Excel to save an AutoRecover version of each open file every '12' minutes"
           ]
         },
         {
@@ -1058,13 +1169,13 @@
         {
           "id": "ep3_q3",
           "variants": [
-            "On the 'Sales Projections' worksheet, in the cells C8:G8, use the fill series feature to project a growth of 27.5 percent per year for the 'London' office"
+            "On the 'Sales Projections' worksheet, in the cells C8:G8, use the fill series feature to project a 20 percent decrease per year for the 'London' office"
           ]
         },
         {
           "id": "ep3_q4",
           "variants": [
-            "Adventure Works Cycles plans to send $700,$800, and $900 gift cards to loyal customers each quarter of the year to celebrate its 50th anniversary. On the 'Loyalty' worksheet, in the cell C4, enter a formula that uses the 'RANDARRAY' function to randomly determine the gift card amount each customer will receive for each quarter. Note: You can use arithmetic operations or additional functions as part of the formula"
+            "Adventure Works Cycles plans to send $200,$300, and $400 gift cards to loyal customers each quarter of the year to celebrate its 50th anniversary. On the 'Loyalty' worksheet, in the cell C4, enter a formula that uses the 'RANDARRAY' function to randomly determine the gift card amount each customer will receive for each quarter. Note: You can use arithmetic operations or additional functions as part of the formula"
           ]
         },
         {
@@ -1095,7 +1206,7 @@
         {
           "id": "ep4_q2",
           "variants": [
-            "On the 'Pricing' worksheet, use Goal Seek to determine the change in cell D4 that would result in a 'Profit' of '$700' in cell F4"
+            "On the 'Pricing' worksheet, use Goal Seek to determine the change in cell D4 that would result in a 'Profit' of '$900' in cell F4"
           ]
         },
         {
@@ -1113,6 +1224,37 @@
       ]
     },
     {
+      "id": "ep2_cruise",
+      "name": "Cruise Bookings",
+      "file": "./exam project3/Cruise Bookings.xlsm",
+      "questions": [
+        {
+          "id": "ep2_q10",
+          "variants": [
+            "You are creating a workbook to track travel reservations for Margie's Travel. On the \"Reservations\" worksheet, use an Excel feature to ungroup the table data. then group the rows 3 to 10"
+          ]
+        },
+        {
+          "id": "ep2_q11",
+          "variants": [
+            "On the \"Reservations\" worksheet, in the \"Excursions\" column, create a conditional formatting rule that displays a Green check when there is a fee. A cell icon should not be displayed when there is not a fee."
+          ]
+        },
+        {
+          "id": "ep2_q12",
+          "variants": [
+            "Edit the \"FormatReport\" macro so that it applies the table style \"TableStyleLight12\" instead of \"TableStyleMedium3\". Note: Macros are disabled for security so you must activated to can resolve the question."
+          ]
+        },
+        {
+          "id": "ep2_q13",
+          "variants": [
+            "On the \"Payment Due\" worksheet, in cell A3, insert a PivotTable that displays data from the \"Reservations\" worksheet. In the PivotTable, display a row for each \"Cabin Type\" and \"Cruise\". For each \"Cabin Type\", display the total and \"Balance.\""
+          ]
+        }
+      ]
+    },
+    {
       "id": "ep5_Wide World Importers",
       "name": "Wide World Importers",
       "file": "./exam project4/Wide World Importers.xlsx",
@@ -1120,7 +1262,7 @@
         {
           "id": "ep5_q1",
           "variants": [
-            "You are creating a workbook to track order data for Wide World Importers. On the 'Orders' worksheet, in the 'Discount' column, modify the conditional formatting rule applied to the largest discounts. Change the font style to Bold and the font color to Green, Accent 6, Darker 25% (from the Theme Colors palette) Note: Do not create any new conditional formatting rules or remove any existing rules."
+            "You are creating a workbook to track order data for Wide World Importers. On the 'Orders' worksheet, in the 'Discount' column, modify the conditional formatting rule applied to the largest discounts. Change the font style to Bold and the font color to Orange, Accent 6, Darker 25%  Note: Do not create any new conditional formatting rules or remove any existing rules."
           ]
         },
         {
